@@ -1,6 +1,4 @@
-See section 2.7 of the [ZedBoard Hardware User Guide][ZedBoard Hardware User Guide] for further information.
-
-**Push buttons**
+# Push buttons
 
 |Signal name|Pin|
 |---|---|
@@ -10,7 +8,7 @@ See section 2.7 of the [ZedBoard Hardware User Guide][ZedBoard Hardware User Gui
 |BTNR|R18|
 |BTNU|T18|
 
-**LEDs**
+# LEDs
 
 |Signal name|Pin|
 |---|---|
@@ -22,5 +20,9 @@ See section 2.7 of the [ZedBoard Hardware User Guide][ZedBoard Hardware User Gui
 |LD5|W22|
 |LD6|U19|
 |LD7|U14|
+
+---
+
+See section 2.7 of the [ZedBoard Hardware User Guide][ZedBoard Hardware User Guide] for further information.
 
 [ZedBoard Hardware User Guide]: http://zedboard.org/sites/default/files/documentations/ZedBoard_HW_UG_v2_2.pdf
